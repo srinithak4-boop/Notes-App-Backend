@@ -1,4 +1,4 @@
-# Notes API - Week 2
+# Notes API 
 
 ## Project Overview
 This project is a RESTful Notes API built using Node.js, Express.js, and MongoDB. It performs complete CRUD (Create, Read, Update, Delete) operations on notes.
